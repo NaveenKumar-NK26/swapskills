@@ -1,0 +1,749 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f8fbff;
+
+    color:#1e293b;
+
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+
+    width:100%;
+
+    height:85px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 90px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+
+}
+
+.navbar ul a{
+
+    text-decoration:none;
+
+    color:#334155;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar ul a:hover{
+
+    color:#2563eb;
+
+}
+
+.active{
+
+    color:#2563eb !important;
+
+}
+
+.nav-btn{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.login-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:white;
+
+    border:2px solid #2563eb;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.signup-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.signup-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 20px rgba(37,99,235,.35);
+
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:150px 100px 100px;
+
+}
+
+.hero-left{
+
+    width:50%;
+
+}
+
+.hero-left h1{
+
+    font-size:60px;
+
+    line-height:78px;
+
+    color:#0f172a;
+
+}
+
+.hero-left p{
+
+    margin-top:25px;
+
+    color:#64748b;
+
+    line-height:30px;
+
+    font-size:18px;
+
+}
+
+.hero-left button{
+
+    margin-top:35px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.hero-left button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 25px rgba(37,99,235,.35);
+
+}
+
+.hero-right{
+
+    width:45%;
+
+}
+
+.hero-right img{
+
+    width:100%;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Story Section
+=========================== */
+
+.story{
+
+    width:100%;
+
+    padding:100px;
+
+    text-align:center;
+
+    background:white;
+
+}
+
+.story h2{
+
+    font-size:42px;
+
+    color:#0f172a;
+
+    margin-bottom:30px;
+
+}
+
+.story p{
+
+    width:75%;
+
+    margin:auto;
+
+    color:#64748b;
+
+    font-size:18px;
+
+    line-height:34px;
+
+}
+
+/* ===========================
+   Mission Section
+=========================== */
+
+.mission{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    padding:80px 100px;
+
+    background:#f8fbff;
+
+}
+
+.card{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:45px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.card i{
+
+    font-size:55px;
+
+    color:#2563eb;
+
+    margin-bottom:25px;
+
+}
+
+.card h3{
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+    color:#0f172a;
+
+}
+
+.card p{
+
+    color:#64748b;
+
+    line-height:30px;
+
+}
+
+/* ===========================
+   How It Works
+=========================== */
+
+.works{
+
+    padding:100px;
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.works h2{
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+    color:#0f172a;
+
+}
+
+.work-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.work-card{
+
+    background:#f8fbff;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.work-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.work-card i{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.work-card:hover i{
+
+    color:white;
+
+}
+
+.work-card h3{
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   Why Choose Us
+=========================== */
+
+.choose{
+
+    padding:100px;
+
+    background:#f8fbff;
+
+    text-align:center;
+
+}
+
+.choose h2{
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+}
+
+.choose-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.choose-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    font-size:50px;
+
+    transition:.4s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.05);
+
+}
+
+.choose-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.choose-card h3{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   Statistics
+=========================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    padding:90px;
+
+    background:#2563eb;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.stats h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+.stats p{
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   Team
+=========================== */
+
+.team{
+
+    padding:100px;
+
+    background:#f8fbff;
+
+    text-align:center;
+
+}
+
+.team h2{
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+    color:#0f172a;
+
+}
+
+.team-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:40px;
+
+}
+
+.member{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:white;
+
+    padding:20px 32px;
+
+    border-radius:18px;
+
+    text-align:left;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.member:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.member img{
+
+    width:72px;
+
+    height:72px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    flex-shrink:0;
+
+}
+
+.member h3{
+
+    font-size:20px;
+
+    color:#0f172a;
+
+    margin-bottom:4px;
+
+}
+
+.member p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.cta{
+
+    padding:100px;
+
+    text-align:center;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.cta h2{
+
+    font-size:38px;
+
+    margin-bottom:15px;
+
+}
+
+.cta p{
+
+    font-size:18px;
+
+    color:#dbeafe;
+
+    margin-bottom:35px;
+
+}
+
+.cta button{
+
+    padding:16px 40px;
+
+    border:none;
+
+    background:white;
+
+    color:#2563eb;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cta button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 25px rgba(0,0,0,.2);
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#0f172a;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
